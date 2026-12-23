@@ -1,0 +1,34 @@
+{
+  "title": "Перечень товаров",
+  "shops": [
+    {
+      "name": "Епицентр",
+      "phone": "",
+      "address": "Черкаси, пр-т Перемоги, 29",
+      "hours": "Пн.Вт.Ср.Чт.Пт.",
+      "map": "https://epicentrk.ua/ua/address/epicentr-cherkasi.html"
+    }
+  ],
+  "items": [
+    {
+      "name": "Шпилька",
+      "code": "КОД 40303043",
+      "img": "",
+      "price": "43.50 ₴/шт. ₴/шт.",
+      "desc": "Шпилька резьбовая метрическая М8Х1000 мм DIN 975 класс прочности 5,8 сталь",
+      "qty": "2",
+      "link": "https://epicentrk.ua/shop/rezbovoy-sterzhen-metricheskiy-din-975-8x1000-mm.html",
+      "shop": "Епицентр"
+    },
+    {
+      "name": "Шайба",
+      "code": "40102800",
+      "img": "",
+      "price": "15.80 ₴/уп.",
+      "desc": "Шайба увеличенная М8 8 шт Expert Fix М8 уп-8 шт",
+      "qty": "2",
+      "link": "https://epicentrk.ua/shop/shayba-uvelichennaya-m8-8-sht-expert-fix-105368.html",
+      "shop": "Епицентр"
+    }
+  ]
+}
